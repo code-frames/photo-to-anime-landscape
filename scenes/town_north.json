@@ -1,0 +1,40 @@
+{
+ "kind": "rooftop",
+ "id": "town_north",
+ "seed": 0,
+ "view": "town-north",
+ "note": "The town with the sun off to the left.",
+ "birds": [
+  [
+   0.6,
+   0.2,
+   -0.012,
+   -0.003,
+   0.004,
+   5
+  ]
+ ],
+ "drift": 0.09,
+ "glow": 1,
+ "camera": {
+  "seconds": 12,
+  "move": [
+   [
+    0,
+    0,
+    0,
+    -3,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    3,
+    1,
+    1.5
+   ]
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "kind": "rooftop",
+ "id": "rooftop_entrance",
+ "seed": 0,
+ "view": "entrance",
+ "note": "The stair house door, flower pots, tall sky.",
+ "birds": [
+  [
+   0.2,
+   0.16,
+   0.014,
+   -0.002,
+   0.004,
+   4
+  ]
+ ],
+ "drift": 0.09,
+ "glow": 1,
+ "camera": {
+  "seconds": 12,
+  "move": [
+   [
+    -0.35,
+    0,
+    0.5,
+    -1,
+    0,
+    0
+   ],
+   [
+    0.5,
+    0.05,
+    -0.35,
+    2,
+    0.8,
+    0
+   ]
+  ]
+ }
+}

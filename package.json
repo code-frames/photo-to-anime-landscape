@@ -1,0 +1,20 @@
+{
+  "name": "photo-to-anime-landscape",
+  "version": "3.16.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  },
+  "description": "Rebuild a photo as a moving anime background, in code",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}

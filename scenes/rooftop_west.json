@@ -1,0 +1,40 @@
+{
+ "kind": "rooftop",
+ "id": "rooftop_west",
+ "seed": 0,
+ "view": "west",
+ "note": "The sun goes down behind the town. Glass rail in front.",
+ "birds": [
+  [
+   0.52,
+   0.2,
+   -0.012,
+   -0.004,
+   0.0045,
+   5
+  ]
+ ],
+ "drift": 0.09,
+ "glow": 1,
+ "camera": {
+  "seconds": 12,
+  "move": [
+   [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   [
+    -0.9,
+    0.1,
+    0.6,
+    2.5,
+    0.5,
+    0
+   ]
+  ]
+ }
+}

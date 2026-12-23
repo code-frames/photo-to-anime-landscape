@@ -1,0 +1,40 @@
+{
+ "kind": "rooftop",
+ "id": "town_east",
+ "seed": 0,
+ "view": "town-east",
+ "note": "The town facing away from the sun, one jet trail.",
+ "birds": [
+  [
+   0.3,
+   0.24,
+   0.012,
+   -0.003,
+   0.004,
+   5
+  ]
+ ],
+ "drift": 0.09,
+ "glow": 1,
+ "camera": {
+  "seconds": 12,
+  "move": [
+   [
+    0,
+    0,
+    0,
+    -3,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    3,
+    1,
+    1.5
+   ]
+  ]
+ }
+}
