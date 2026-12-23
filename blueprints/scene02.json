@@ -1,0 +1,358 @@
+{
+  "id": "scene02",
+  "seed": 812,
+  "bloom": {
+    "strength": 0.23,
+    "radius": 0.39,
+    "threshold": 0.85,
+    "glow": 0.055,
+    "glowThreshold": 0.38
+  },
+  "camera": {
+    "az": 180,
+    "el": 0.8,
+    "verticalFov": 54,
+    "aspect": 0.56100982,
+    "eye": 1.75
+  },
+  "sun": {
+    "az": 112,
+    "el": 10
+  },
+  "palette": {
+    "time": "sunset",
+    "skyZenith": "#82a8c6",
+    "skyHorizon": "#fff3dc",
+    "cloudLit": "#fff5dc",
+    "cloudShade": "#abbad1",
+    "hazeColor": "#c3d1d5",
+    "shadowTint": "#213952",
+    "sunlitFoliage": "#d6b641",
+    "shadowFoliage": "#102e25",
+    "rock": "#42566b",
+    "rockLit": "#e2ad73",
+    "snow": "#fff4da"
+  },
+  "skyStops": [
+    {
+      "el": 0,
+      "zenithMix": 0
+    },
+    {
+      "el": 14,
+      "zenithMix": 0.13
+    },
+    {
+      "el": 21,
+      "zenithMix": 0.49
+    },
+    {
+      "el": 29,
+      "zenithMix": 1
+    }
+  ],
+  "clouds": [],
+  "mountains": {
+    "ridge": [
+      {
+        "az": 158,
+        "el": 14
+      },
+      {
+        "az": 165,
+        "el": 15.5
+      },
+      {
+        "az": 167,
+        "el": 14.6
+      },
+      {
+        "az": 170,
+        "el": 15.4
+      },
+      {
+        "az": 173,
+        "el": 17.7
+      },
+      {
+        "az": 175,
+        "el": 17.2
+      },
+      {
+        "az": 178.2,
+        "el": 19.6
+      },
+      {
+        "az": 180,
+        "el": 18.5
+      },
+      {
+        "az": 182.3,
+        "el": 17.9
+      },
+      {
+        "az": 184.3,
+        "el": 16.1
+      },
+      {
+        "az": 187,
+        "el": 15.1
+      },
+      {
+        "az": 189.7,
+        "el": 15.4
+      },
+      {
+        "az": 193,
+        "el": 17.8
+      },
+      {
+        "az": 195,
+        "el": 18.7
+      },
+      {
+        "az": 201,
+        "el": 15
+      }
+    ],
+    "snowline": 15.4,
+    "snowShade": "#b9cad9",
+    "glacier": {
+      "az": 187,
+      "width": 4.4,
+      "drop": 3.8
+    }
+  },
+  "hills": [
+    {
+      "contour": [
+        {
+          "az": 158,
+          "el": 14
+        },
+        {
+          "az": 165,
+          "el": 12.7
+        },
+        {
+          "az": 171,
+          "el": 10.3
+        },
+        {
+          "az": 175,
+          "el": 8.1
+        },
+        {
+          "az": 179,
+          "el": 5.1
+        },
+        {
+          "az": 200,
+          "el": 0
+        }
+      ],
+      "shade": "#253f4d",
+      "lit": "#556961"
+    },
+    {
+      "contour": [
+        {
+          "az": 160,
+          "el": -1
+        },
+        {
+          "az": 179,
+          "el": 4.8
+        },
+        {
+          "az": 185,
+          "el": 8.7
+        },
+        {
+          "az": 190,
+          "el": 13.1
+        },
+        {
+          "az": 195,
+          "el": 16.1
+        },
+        {
+          "az": 202,
+          "el": 17
+        }
+      ],
+      "shade": "#243f40",
+      "lit": "#99864b"
+    }
+  ],
+  "forests": [
+    {
+      "hill": 0,
+      "start": 156,
+      "end": 180,
+      "species": [
+        "fir",
+        "pine"
+      ],
+      "height": 0.35,
+      "depth": 9,
+      "exposure": 0.08,
+      "inset": 0.13
+    },
+    {
+      "hill": 1,
+      "start": 178,
+      "end": 202,
+      "species": [
+        "pine",
+        "fir"
+      ],
+      "height": 0.63,
+      "depth": 12,
+      "exposure": 0.43,
+      "inset": 0.38
+    }
+  ],
+  "water": {
+    "level": 0,
+    "start": 0.8,
+    "end": 78,
+    "color": "#193d55",
+    "shallow": "#308c79",
+    "clarity": 0.89,
+    "ripple": 0.14,
+    "shore": [
+      [
+        -24,
+        31
+      ],
+      [
+        -14,
+        45
+      ],
+      [
+        -7,
+        53
+      ],
+      [
+        0,
+        46
+      ],
+      [
+        6,
+        36
+      ],
+      [
+        12,
+        26
+      ],
+      [
+        23,
+        20
+      ]
+    ]
+  },
+  "bank": {
+    "rise": 0.155,
+    "path": [
+      [
+        19,
+        22
+      ],
+      [
+        12,
+        29
+      ],
+      [
+        6,
+        39
+      ],
+      [
+        3.7,
+        49
+      ],
+      [
+        4.8,
+        56
+      ],
+      [
+        2,
+        68
+      ]
+    ],
+    "pathWidth": 1.85,
+    "pathColor": "#f4d3a1",
+    "trees": [
+      {
+        "x": [
+          -24,
+          -5
+        ],
+        "height": [
+          3,
+          10
+        ],
+        "species": [
+          "fir",
+          "pine"
+        ]
+      },
+      {
+        "x": [
+          -5,
+          5
+        ],
+        "height": [
+          2,
+          5
+        ],
+        "species": [
+          "fir",
+          "pine"
+        ]
+      },
+      {
+        "x": [
+          5,
+          25
+        ],
+        "height": [
+          5,
+          11
+        ],
+        "species": [
+          "pine",
+          "fir"
+        ]
+      }
+    ],
+    "nearShore": [
+      [
+        0.32,
+        3.1
+      ],
+      [
+        0.53,
+        3.5
+      ],
+      [
+        0.89,
+        4.1
+      ],
+      [
+        1.5,
+        5.8
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "cover": [
+      "grass",
+      "reeds",
+      "stones"
+    ]
+  },
+  "meadow": null
+}

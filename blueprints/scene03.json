@@ -1,0 +1,86 @@
+{
+  "id": "scene03",
+  "seed": 319,
+  "camera": {
+    "az": 180,
+    "el": 11,
+    "verticalFov": 42,
+    "aspect": 0.56269113,
+    "eye": 1.6
+  },
+  "sun": {
+    "az": 213,
+    "el": 3
+  },
+  "palette": {
+    "time": "sunset",
+    "skyZenith": "#a08eda",
+    "skyHorizon": "#ffc7b8",
+    "cloudLit": "#ffebdc",
+    "cloudShade": "#ad80af",
+    "hazeColor": "#ffd4d9",
+    "shadowTint": "#462850",
+    "sunlitFoliage": "#ffcbda",
+    "shadowFoliage": "#682f55",
+    "rock": "#40334a",
+    "rockLit": "#966478",
+    "snow": "#fff5ee"
+  },
+  "skyStops": [
+    {
+      "el": 0,
+      "zenithMix": 0
+    },
+    {
+      "el": 10,
+      "zenithMix": 0.15
+    },
+    {
+      "el": 21,
+      "zenithMix": 0.46
+    },
+    {
+      "el": 34,
+      "zenithMix": 1
+    }
+  ],
+  "clouds": [],
+  "mountains": {
+    "ridge": [],
+    "snowline": null
+  },
+  "hills": [],
+  "forests": [],
+  "water": null,
+  "meadow": null,
+  "castle": {
+    "centerX": 0.565,
+    "roofY": 0.345,
+    "width": 0.82,
+    "roof": "#315969",
+    "plaster": "#e7bfbc",
+    "shade": "#ad97ba",
+    "gold": "#e4a661",
+    "windows": "#ffce75"
+  },
+  "sakura": {
+    "petals": [
+      "#642c4b",
+      "#974564",
+      "#d97794",
+      "#fbaebd",
+      "#ffdfcd"
+    ],
+    "bark": "#422138",
+    "canopy": 0.32,
+    "grove": 0.74,
+    "foregroundBlur": 5.6
+  },
+  "bloom": {
+    "strength": 0.225,
+    "radius": 0.42,
+    "threshold": 0.86,
+    "glow": 0.04,
+    "glowThreshold": 0.52
+  }
+}

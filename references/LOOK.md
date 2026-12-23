@@ -1,0 +1,17 @@
+# Painting from a landscape reference
+
+## Translate the framing
+
+The camera uses vertical field of view in degrees and width divided by height for aspect. Start from the estimated angles in the middle of the view. Azimuth 0 faces north along −Z, 90 faces east, and 180 faces south. A positive elevation looks upward. For a normalized landmark (x,y) measured visually from the bottom left, set t = tan(verticalFov / 2), a = (2x − 1) × aspect × t, b = (2y − 1) × t. With pitch p, forward = cos(p) − b × sin(p). Add atan2(a, forward) to the camera azimuth. Elevation is atan2(sin(p) + b × cos(p), hypot(a,forward)). Convert degrees to radians for trigonometry and results back to degrees. Use a few landmarks and allow artistic variation.
+
+- Describe palette colors with six-digit hex values. Put skyStops in increasing elevation order. zenithMix blends from horizon at 0 to zenith at 1. Set sun.az and sun.el independently of camera angles. Use the daylight or sunset grade.
+- Set cloud azimuth, base elevation and angular width and height. Use unequal banks, leave sky gaps and keep the top of the visible cloud volume inside the sky band. Retain the normal field, cel bands, rim and turbulence. Adjust cloudShade before increasing bloom.
+- Supply ridge and hill points in ascending azimuth. Across north use 350, 360, 370. Extend beyond the frame. Author the visible crop within the sky band −8° to 40°, mountain band −12° to 27° and terrain band −35° to 22°. The painted bands wrap extrapolated scenery around the eye. Only the chosen view is art-directed.
+- Keep snow on selected upper facets. Change snowline in degrees or use null. Preserve long diagonal strokes and a value break between blue foothills and the next slope. Avoid high-frequency fractal rock.
+- Hills paint back to front. Each forest refers to a zero-based hill index. start and end are azimuths, inset places crowns below the crest, height and depth are angular sizes and exposure is the share of brighter tree sprites. Use overlapping pine, fir and oak crowns. If a cut edge is visible, widen the zone or break it into overlapping stands. Keep open ground between forest belts.
+- Set meadow near and far in metres. rise controls cross-slope relief. Place grouped flowers in depth intervals with petal radius size in metres. Reduce saturation contrast and grass density before adding blur. Keep grouped leaves attached to the mesh. No sky dust or isolated luminous points.
+- Optional water uses level above the local ground origin and positive start and end distances along the camera direction. Choose a shoreline outside the nearest meadow. Omit shore for a painted surface. Supply an ascending water.shore profile for planar reflections. Each pair is horizontal offset right and forward distance in camera-aligned metres. Use bank.path points in increasing forward distance, and bank.nearShore in increasing horizontal offset. Inspect the reflection, shelf and tree contact at 100%.
+
+## Review
+
+At thumbnail scale compare the cloud gaps, peak rhythm, valley opening, focal contrast and foreground share. At 100% check for clipped or airbrushed clouds, regular stripes, tree walls, sharp grass noise, floating petals and loose specks. For a moving shot, compare frame 0 and 90 with the same seed. Adjust the smallest relevant group and retain both files. Historical town and rooftop images in this folder are technique references only.
